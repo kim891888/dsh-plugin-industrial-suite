@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>新精英工业企业全流程管理</title>
+  <style>
+    :root {
+      --dsw-alias-bg-base: #f4f6f9;
+      --dsw-alias-bg-layer-1: #ffffff;
+      --dsw-alias-bg-layer-2: #eef1f5;
+      --dsw-alias-border-l1: #e3e7ee;
+      --dsw-alias-border-l2: #cbd3df;
+      --dsw-alias-label-primary: #0f172a;
+      --dsw-alias-label-secondary: #5b6677;
+      --dsw-alias-brand-primary: #2563eb;
+      --dsw-alias-state-success-primary: #15803d;
+      --dsw-alias-state-warn-primary: #c26a08;
+      --dsw-alias-state-error-primary: #dc2626;
+      --dsw-alias-state-idle-primary: #64748b;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --dsw-alias-bg-base: #0d1015;
+        --dsw-alias-bg-layer-1: #151a22;
+        --dsw-alias-bg-layer-2: #1c232d;
+        --dsw-alias-border-l1: #252d39;
+        --dsw-alias-border-l2: #384252;
+        --dsw-alias-label-primary: #e8ecf3;
+        --dsw-alias-label-secondary: #97a3b4;
+        --dsw-alias-brand-primary: #6aa5ff;
+        --dsw-alias-state-success-primary: #4ade80;
+        --dsw-alias-state-warn-primary: #fbbf24;
+        --dsw-alias-state-error-primary: #f87171;
+        --dsw-alias-state-idle-primary: #94a3b8;
+      }
+    }
+    html, body, #app { height: 100%; }
+    body { margin: 0; background: var(--dsw-alias-bg-base); }
+    .suite-boot-error { padding: 40px; font: 14px/1.7 -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; color: #b91c1c; }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+  <script src="./assets/react.production.min.js"></script>
+  <script src="./assets/react-dom.production.min.js"></script>
+  <script>
+    window.__ModuleLoader__ = {
+      load: function (definition) { window.__SUITE_DEFINITION__ = definition; },
+    };
+  </script>
+  <script src="./assets/suite.client.js"></script>
+  <script src="./boot.js"></script>
+</body>
+</html>

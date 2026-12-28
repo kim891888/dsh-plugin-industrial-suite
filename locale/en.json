@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "NewTalentX Industrial Enterprise Suite",
+    "description": "NewTalentX industrial enterprise full-process workbench: sales orders, production planning and BOMs, purchasing, inventory, operation reporting, quality inspection, equipment maintenance and cost accounting in one panel. Open it from the sidebar; it ships with demo data, supports JSON import/export, and stores data only in this machine’s DSH WebView storage without connecting to external systems.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "name": "dsh-plugin-industrial-suite",
+  "version": "1.0.0",
+  "description": "NewTalentX Industrial Enterprise Suite: a local-first full-process management workbench for DeepSeek Harness covering sales orders, production planning and BOM, purchasing, inventory, quality inspection, equipment maintenance and cost accounting.",
+  "license": "MIT",
+  "author": "kim891888",
+  "type": "module",
+  "icon": "icon.svg",
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale/*.json",
+    "docs",
+    "standalone",
+    "README.md",
+    "LICENSE",
+    "publish"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node test/domain.test.mjs",
+    "build:standalone": "node scripts/build-standalone.mjs",
+    "serve": "node standalone/server.mjs --port 8080"
+  },
+  "keywords": [
+    "newtalentx",
+    "industrial-erp",
+    "production",
+    "quality",
+    "cost-accounting"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kim891888/dsh-plugin-industrial-suite.git"
+  },
+  "homepage": "https://github.com/kim891888/dsh-plugin-industrial-suite#readme",
+  "bugs": {
+    "url": "https://github.com/kim891888/dsh-plugin-industrial-suite/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
