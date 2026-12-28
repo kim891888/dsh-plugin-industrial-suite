@@ -13,7 +13,7 @@
 
 - **插件市场**：收录后可在 **插件市场** 搜索「新精英工业企业全流程管理」（英文界面：NewTalentX Industrial Enterprise Suite）安装。
 - **本地目录**：在 **设置 → 插件 → 添加本地插件** 选择本目录（`dsh-plugin-industrial-suite`），无需联网。
-- **GitHub**（仓库推送后）：`dsh plugin --profile desktop add github:kim891888/dsh-plugin-industrial-suite`。
+- **GitHub**：`dsh plugin --profile desktop add github:kim891888/dsh-plugin-industrial-suite`（仓库已公开：<https://github.com/kim891888/dsh-plugin-industrial-suite>）。
 - 安装完成后在左侧栏点击 **新精英工业企业全流程管理**；首次打开自动载入完整演示数据。
 - 打开英文界面可在 DSH 语言设置切换为 English。
 
@@ -101,8 +101,12 @@ locale/            插件管理器展示信息（中/英）
 
 ## 发布到插件市场
 
-DSH 内置插件市场只收录 [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) 精选列表中的条目：把本仓库推送到 GitHub 后，向该列表的 `data/plugins/kim891888__dsh-plugin-industrial-suite.yml` 提交一个 PR 即可。已备好条目 YAML 与完整步骤，见 [publish/PUBLISHING.md](publish/PUBLISHING.md)。
+DSH 内置插件市场只收录 [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) 精选列表中的条目。
 
-本机当前无法访问 GitHub 且没有 GitHub 凭据，因此「创建仓库、推送、提 PR」尚未执行；功能、版本号（1.0.0）、双语元数据与图标均已就绪。
+- 插件仓库：<https://github.com/kim891888/dsh-plugin-industrial-suite>（公开，已添加 `dsh-plugin` topic）
+- 收录 PR：[awesome-dsh-plugin#27474](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/27474)
+- 条目数据：[publish/awesome-dsh-plugin.yml](publish/awesome-dsh-plugin.yml)
+
+新仓库需要满 1 天后 CI 才会通过（CI 会自动重跑，无需重复提交）；PR 合并后即可在插件市场搜索「新精英工业企业全流程管理」安装。
 
 DSH 兼容范围：`^0.4.0-rc.1`。

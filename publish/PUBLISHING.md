@@ -8,17 +8,16 @@ DSH 内置插件市场（dshmarket）读取精选列表 [awesome-dsh-plugin](htt
 data/plugins/kim891888__dsh-plugin-industrial-suite.yml
 ```
 
-## 步骤
+## 当前状态
 
-1. 在 GitHub 创建**公开**仓库 `kim891888/dsh-plugin-industrial-suite`（名称可按需调整，并同步改 YAML 里的 `name` / `url`）。
-2. 推送本目录到该仓库的 `main` 分支，并为仓库添加 `dsh-plugin` topic。
-3. Fork `awesome-dsh-plugin/awesome-dsh-plugin`，把本目录的 `awesome-dsh-plugin.yml` 放到 `data/plugins/kim891888__dsh-plugin-industrial-suite.yml`，提交 PR。
-4. 等待 PR 合并后，在 DSH **插件市场** 搜索「新精英工业企业全流程管理」安装。
+- ✅ 公开仓库已创建并推送：[kim891888/dsh-plugin-industrial-suite](https://github.com/kim891888/dsh-plugin-industrial-suite)
+- ✅ 仓库已添加 `dsh-plugin` topic，并声明 `dsh.bundle`、`dsh.client`、双语元数据与图标
+- ✅ 收录 PR 已提交：[awesome-dsh-plugin#27474](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/27474)
+- ⏳ 等待 CI 与维护者合并：新仓库创建于 2026-12-28，需满 1 天后 CI 的仓库年龄检查才会通过；按贡献说明，CI 会在仓库足够旧时自动重跑，无需重复提交
+- ⏳ 合并后即可在 DSH 插件市场搜索「新精英工业企业全流程管理」安装
 
-## 本机可直接执行的推送命令（需要已登录 GitHub / 有推送凭据）
+## 后续更新版本
 
-```sh
-git push -u origin main
-```
-
-本机当前没有 GitHub 凭据、且访问 github.com 超时，所以这两步（创建仓库与提 PR）尚未执行；其余材料已就绪。
+1. 修改代码后执行 `npm run build && npm run build:standalone && npm test`。
+2. 更新 `package.json` 的 `version`，提交并推送到 `main`，打新标签（如 `v1.0.1`）。
+3. 插件市场按仓库信息自动刷新收录内容，通常无需再次提 PR。
